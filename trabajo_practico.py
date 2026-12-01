@@ -33,7 +33,7 @@ import numpy as np
 # PARÁMETROS
 # =====================================================================================
 # --- Máscara roja (HSV) ---
-S_MIN, V_MIN = 150, 60
+S_MIN, V_MIN = 120, 60
 ESCALA = 1 / 3                 # la detección de reposo usa frames reducidos (más rápido)
 
 # --- A) Frames con los dados quietos ---
@@ -46,7 +46,7 @@ UMBRAL = 0.05                  # diferencia máxima con el frame quieto (fracci�
 TAM_CIERRE = 15                # clausura: rellena los puntos de los dados
 TAM_APERTURA = 11              # apertura (erosión + dilatación) sobre la máscara de dados
 AREA_MIN_DADO, AREA_MAX_DADO = 1500, 12000
-CUADRADO_MIN = 0.70            # área / lado_mayor^2 del rectángulo base (cuadrado perfecto = 1; dados reales 0.78-0.93)
+CUADRADO_MIN = 0.65            # área / lado_mayor^2 del rectángulo base (cuadrado perfecto = 1; dados reales 0.78-0.93)
 TAM_BORDE = 5                  # se erosiona el dado para no analizar su borde
 PAD = 10                       # margen al recortar cada dado
 
